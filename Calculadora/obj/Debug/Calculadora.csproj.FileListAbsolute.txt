@@ -1,0 +1,19 @@
+C:\Users\DELL\OneDrive\Documentos\Programacion visual\Calculadora basica\Calculadora\bin\Debug\Calculadora.exe.config
+C:\Users\DELL\OneDrive\Documentos\Programacion visual\Calculadora basica\Calculadora\bin\Debug\Calculadora.exe
+C:\Users\DELL\OneDrive\Documentos\Programacion visual\Calculadora basica\Calculadora\bin\Debug\Calculadora.pdb
+C:\Users\DELL\OneDrive\Documentos\Programacion visual\Calculadora basica\Calculadora\obj\Debug\Calculadora.csproj.AssemblyReference.cache
+C:\Users\DELL\OneDrive\Documentos\Programacion visual\Calculadora basica\Calculadora\obj\Debug\Calculadora.Form1.resources
+C:\Users\DELL\OneDrive\Documentos\Programacion visual\Calculadora basica\Calculadora\obj\Debug\Calculadora.csproj.GenerateResource.cache
+C:\Users\DELL\OneDrive\Documentos\Programacion visual\Calculadora basica\Calculadora\obj\Debug\Calculadora.csproj.CoreCompileInputs.cache
+C:\Users\DELL\OneDrive\Documentos\Programacion visual\Calculadora basica\Calculadora\obj\Debug\Calculadora.exe
+C:\Users\DELL\OneDrive\Documentos\Programacion visual\Calculadora basica\Calculadora\obj\Debug\Calculadora.pdb
+C:\Users\omarn\Downloads\Calculadora basica\Calculadora\bin\Debug\Calculadora.exe.config
+C:\Users\omarn\Downloads\Calculadora basica\Calculadora\bin\Debug\Calculadora.exe
+C:\Users\omarn\Downloads\Calculadora basica\Calculadora\bin\Debug\Calculadora.pdb
+C:\Users\omarn\Downloads\Calculadora basica\Calculadora\obj\Debug\Calculadora.csproj.AssemblyReference.cache
+C:\Users\omarn\Downloads\Calculadora basica\Calculadora\obj\Debug\Calculadora.exe.config
+C:\Users\omarn\Downloads\Calculadora basica\Calculadora\obj\Debug\Calculadora.Form1.resources
+C:\Users\omarn\Downloads\Calculadora basica\Calculadora\obj\Debug\Calculadora.csproj.GenerateResource.cache
+C:\Users\omarn\Downloads\Calculadora basica\Calculadora\obj\Debug\Calculadora.csproj.CoreCompileInputs.cache
+C:\Users\omarn\Downloads\Calculadora basica\Calculadora\obj\Debug\Calculadora.exe
+C:\Users\omarn\Downloads\Calculadora basica\Calculadora\obj\Debug\Calculadora.pdb
